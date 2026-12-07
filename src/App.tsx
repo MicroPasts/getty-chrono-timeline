@@ -15,7 +15,7 @@ export function App() {
       initialData={gettyDataset}
       initialItemId="getty-01-victorious-youth"
       initialTheme="dark"
-      disableIngest
+      showIngest={false}
       showExport={false}
       onSelectItem={handleSelectItem}
     />
