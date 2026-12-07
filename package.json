@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@micropasts/chrono-manifest": "^1.0.3",
+    "maplibre-gl": "^6.21.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
