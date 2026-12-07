@@ -1,0 +1,1082 @@
+{
+  "id": "getty-museum-history-collection",
+  "title": "J. Paul Getty Museum — History & Collection",
+  "subtitle": "15 Milestones & Highlights · Getty IIIF Presentation 3.0 & Linked Art JSON-LD",
+  "format": "mixed",
+  "items": [
+    {
+      "id": "getty-01-victorious-youth",
+      "title": "Statue of a Victorious Youth (77.AB.30)",
+      "displayDate": "300 – 100 BCE",
+      "start": -71634240000000,
+      "end": -65322892800000,
+      "summary": "A rare life-size Hellenistic Greek bronze of a naked young athlete crowning himself with an olive wreath, cast by the lost-wax process with inlaid copper nipples. Recovered from the Adriatic Sea in 1964 and acquired by the J. Paul Getty Museum in 1977, it became one of the defining antiquities of the Getty Villa.",
+      "location": {
+        "lng": 21.6303,
+        "lat": 37.6386,
+        "zoom": 12,
+        "pitch": 50,
+        "bearing": -15
+      },
+      "media": {
+        "type": "iiif",
+        "sourceUrl": "https://media.getty.edu/iiif/manifest/def7f0d2-47e8-44d4-8106-475b0ea88607",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum (77.AB.30) · Getty IIIF Presentation 3.0"
+      },
+      "raw": {
+        "__sourceFormat": "iiif",
+        "accessionNumber": "77.AB.30",
+        "linkedArtUri": "https://data.getty.edu/museum/collection/object/f0bbcd41-03d2-434a-988c-fa0675ce8d91",
+        "localLinkedArtSnapshot": "./data/linked-art/f0bbcd41-03d2-434a-988c-fa0675ce8d91.json",
+        "homepage": "https://www.getty.edu/art/collection/object/103QSX",
+        "culture": "Greek (Hellenistic)",
+        "medium": "Bronze with inlaid copper",
+        "currentGallery": "Getty Villa, Gallery 111, The Hellenistic World"
+      }
+    },
+    {
+      "id": "getty-02-lansdowne-herakles",
+      "title": "Statue of Hercules (Lansdowne Herakles, 70.AA.109)",
+      "displayDate": "ca. 125 CE",
+      "start": -58222540800000,
+      "summary": "Excavated in 1790 near Hadrian's Villa in Tivoli and long housed at Lansdowne House in London, this monumental Roman marble sculpture of Herakles was purchased by J. Paul Getty in 1951. It became the centerpiece of his Ranch House museum and inspired the Roman-villa architecture of the Getty Villa, where it anchors the Temple of Hercules gallery.",
+      "location": {
+        "lng": 12.7747,
+        "lat": 41.9428,
+        "zoom": 14.5,
+        "pitch": 55,
+        "bearing": 12
+      },
+      "media": {
+        "type": "iiif",
+        "sourceUrl": "https://media.getty.edu/iiif/manifest/d32199de-93d8-4278-a922-8342b9d4a624",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum (70.AA.109) · Getty IIIF Presentation 3.0"
+      },
+      "raw": {
+        "__sourceFormat": "iiif",
+        "accessionNumber": "70.AA.109",
+        "linkedArtUri": "https://data.getty.edu/museum/collection/object/d0522bc3-ed1c-4896-92a6-7600b26d1acc",
+        "localLinkedArtSnapshot": "./data/linked-art/d0522bc3-ed1c-4896-92a6-7600b26d1acc.json",
+        "homepage": "https://www.getty.edu/art/collection/object/103QSP",
+        "culture": "Roman",
+        "medium": "Pentelic marble (193.5 cm)",
+        "findspot": "Hadrian's Villa, Tivoli, Italy (1790)",
+        "acquiredByGetty": "Purchased by J. Paul Getty through Spink & Son, 1951; donated 1970",
+        "currentGallery": "Getty Villa, Gallery 108, Temple of Hercules"
+      }
+    },
+    {
+      "id": "getty-03-spinola-hours",
+      "title": "Spinola Hours — February Calendar Page (Ms. Ludwig IX 18, fol. 2)",
+      "displayDate": "ca. 1510 – 1520",
+      "start": -14516236800000,
+      "end": -14200704000000,
+      "summary": "Illuminated in Bruges or Ghent by the Master of James IV of Scotland, the Spinola Hours is among the most inventive Flemish Renaissance books of hours. Acquired in 1983 as part of the landmark Peter and Irene Ludwig collection of 144 medieval and Renaissance manuscripts, it established the Getty Museum's Department of Manuscripts.",
+      "location": {
+        "lng": 3.2247,
+        "lat": 51.2093,
+        "zoom": 13.5,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "media": {
+        "type": "iiif",
+        "sourceUrl": "https://media.getty.edu/iiif/manifest/3734577f-0199-4ab4-8905-c162f86d7a6b",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum (Ms. Ludwig IX 18 / 83.ML.114.2) · Getty IIIF"
+      },
+      "raw": {
+        "__sourceFormat": "iiif",
+        "accessionNumber": "83.ML.114.2",
+        "linkedArtUri": "https://data.getty.edu/museum/collection/object/50327d5b-7ef9-4d84-a33b-02272cae9769",
+        "localLinkedArtSnapshot": "./data/linked-art/50327d5b-7ef9-4d84-a33b-02272cae9769.json",
+        "homepage": "https://www.getty.edu/art/collection/object/103S7P",
+        "artist": "Master of James IV of Scotland",
+        "origin": "Bruges or Ghent, Belgium",
+        "medium": "Tempera colors, gold, and ink on parchment",
+        "departmentMilestone": "1983 Ludwig Manuscript Collection acquisition"
+      }
+    },
+    {
+      "id": "getty-04-pontormo-halberdier",
+      "title": "Portrait of a Halberdier (Francesco Guardi?) by Pontormo (89.PA.49)",
+      "displayDate": "1529 – 1530",
+      "start": -13916620800000,
+      "end": -13885084800000,
+      "summary": "Painted during the siege of Florence by Jacopo Pontormo, this commanding Mannerist portrait depicts a young Florentine soldier grasping a halberd before a stone bastion. Acquired at auction in 1989, it is one of the cornerstones of the Getty Museum's Italian Renaissance paintings collection.",
+      "location": {
+        "lng": 11.2558,
+        "lat": 43.7696,
+        "zoom": 13.8,
+        "pitch": 55,
+        "bearing": 15
+      },
+      "media": {
+        "type": "iiif",
+        "sourceUrl": "https://media.getty.edu/iiif/manifest/6631f6e3-04c3-430e-a1d6-127cf34c1756",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum (89.PA.49) · Getty IIIF Presentation 3.0"
+      },
+      "raw": {
+        "__sourceFormat": "iiif",
+        "accessionNumber": "89.PA.49",
+        "linkedArtUri": "https://data.getty.edu/museum/collection/object/56016db9-20a4-4a99-814b-23ac542a106e",
+        "localLinkedArtSnapshot": "./data/linked-art/56016db9-20a4-4a99-814b-23ac542a106e.json",
+        "homepage": "https://www.getty.edu/art/collection/object/103QSE",
+        "artist": "Pontormo (Jacopo Carucci)",
+        "origin": "Florence, Italy",
+        "medium": "Oil (or oil and tempera) on panel transferred to canvas"
+      }
+    },
+    {
+      "id": "getty-05-rembrandt-europa",
+      "title": "The Abduction of Europa by Rembrandt van Rijn (95.PB.7)",
+      "displayDate": "1632",
+      "start": -10666252800000,
+      "summary": "Rembrandt's luminous 1632 panel reimagines Ovid's Metamorphoses along a Dutch coastal harbor, pairing classical myth with gleaming golden reflections and dramatic Baroque movement. Acquired in 1995 ahead of the Getty Center's opening, it anchors the Museum's Dutch Golden Age galleries in the East Pavilion.",
+      "location": {
+        "lng": 4.9041,
+        "lat": 52.3676,
+        "zoom": 13.2,
+        "pitch": 50,
+        "bearing": -8
+      },
+      "media": {
+        "type": "iiif",
+        "sourceUrl": "https://media.getty.edu/iiif/manifest/ad247fcb-5630-4a3a-841f-6f412198a68f",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum (95.PB.7) · Getty IIIF Presentation 3.0"
+      },
+      "raw": {
+        "__sourceFormat": "iiif",
+        "accessionNumber": "95.PB.7",
+        "linkedArtUri": "https://data.getty.edu/museum/collection/object/d91348af-37bf-49cd-8322-f7d4f0751cd9",
+        "localLinkedArtSnapshot": "./data/linked-art/d91348af-37bf-49cd-8322-f7d4f0751cd9.json",
+        "homepage": "https://www.getty.edu/art/collection/object/103QS8",
+        "artist": "Rembrandt Harmensz. van Rijn",
+        "origin": "Amsterdam, Netherlands",
+        "medium": "Oil on single oak panel",
+        "currentGallery": "Getty Center, Museum East Pavilion, Gallery E205"
+      }
+    },
+    {
+      "id": "getty-06-savonnerie-carpet",
+      "title": "Savonnerie Carpet (70.DC.63) — Live Getty Linked Art",
+      "displayDate": "ca. 1665 – 1667",
+      "start": -9624787200000,
+      "end": -9561715200000,
+      "summary": "Woven at the royal Savonnerie manufactory in Paris under Philippe and Simon Lourdet, this monumental knotted-pile wool carpet was purchased by J. Paul Getty at the landmark June 1938 Mortimer L. Schiff sale in London—one of the foundational acquisitions of his decorative arts collection. Loaded live via the Getty Linked Art JSON-LD API.",
+      "location": {
+        "lng": 2.2974,
+        "lat": 48.8644,
+        "zoom": 14,
+        "pitch": 52,
+        "bearing": 18
+      },
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://data.getty.edu/museum/collection/object/35d51674-8e5d-4fa4-b05b-183f0bf1ed08",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum Linked Art API (70.DC.63)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art",
+        "accessionNumber": "70.DC.63",
+        "iiifManifestUri": "https://media.getty.edu/iiif/manifest/2487b832-c4f5-49a2-b3e3-eb08fdfda072",
+        "localLinkedArtSnapshot": "./data/linked-art/35d51674-8e5d-4fa4-b05b-183f0bf1ed08.json",
+        "homepage": "https://www.getty.edu/art/collection/object/105X51"
+      }
+    },
+    {
+      "id": "getty-07-molitor-rolltop-desk",
+      "title": "Rolltop Desk by Bernard Molitor (67.DA.9) — Live Getty Linked Art",
+      "displayDate": "ca. 1785 – 1788",
+      "start": -5837961600000,
+      "end": -5743353600000,
+      "summary": "Crafted in Paris by master ébéniste Bernard Molitor with gilt-bronze mounts by François Rémond and formerly associated with Louis XVI, this neoclassical rolltop desk was acquired by J. Paul Getty at Christie's London in June 1938 (the Mortimer L. Schiff sale) and donated to the Museum in 1967. Loaded live from data.getty.edu.",
+      "location": {
+        "lng": 2.3376,
+        "lat": 48.8606,
+        "zoom": 14.2,
+        "pitch": 55,
+        "bearing": -12
+      },
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://data.getty.edu/museum/collection/object/46601a8e-4bcf-4846-9756-aac3bd19490f",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum Linked Art API (67.DA.9)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art",
+        "accessionNumber": "67.DA.9",
+        "iiifManifestUri": "https://media.getty.edu/iiif/manifest/86668943-6858-41cb-9b01-6aa132b16271",
+        "localLinkedArtSnapshot": "./data/linked-art/46601a8e-4bcf-4846-9756-aac3bd19490f.json",
+        "homepage": "https://www.getty.edu/art/collection/object/103SCH"
+      }
+    },
+    {
+      "id": "getty-08-manet-jeanne-spring",
+      "title": "Jeanne (Spring) by Édouard Manet (2014.62)",
+      "displayDate": "1881",
+      "start": -2808518400000,
+      "summary": "Exhibited to acclaim at the Paris Salon of 1882, Édouard Manet's luminous portrait of Parisian actress Jeanne Demarsy personifies Spring in a floral day dress and parasol against vibrant foliage. Acquired in November 2014, it is a centerpiece of the Getty Center's Impressionist galleries.",
+      "location": {
+        "lng": 2.3266,
+        "lat": 48.8764,
+        "zoom": 13.8,
+        "pitch": 50,
+        "bearing": 10
+      },
+      "media": {
+        "type": "iiif",
+        "sourceUrl": "https://media.getty.edu/iiif/manifest/db379bba-801c-4650-bc31-3ff2f712eb21",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum (2014.62) · Getty IIIF Presentation 3.0"
+      },
+      "raw": {
+        "__sourceFormat": "iiif",
+        "accessionNumber": "2014.62",
+        "linkedArtUri": "https://data.getty.edu/museum/collection/object/951295b7-dfb2-42fa-b06e-5a1c350dd88d",
+        "localLinkedArtSnapshot": "./data/linked-art/951295b7-dfb2-42fa-b06e-5a1c350dd88d.json",
+        "homepage": "https://www.getty.edu/art/collection/object/103QTZ",
+        "artist": "Édouard Manet",
+        "origin": "Paris, France",
+        "medium": "Oil on canvas (74 × 51.5 cm)",
+        "currentGallery": "Getty Center, Museum West Pavilion, Gallery W204"
+      }
+    },
+    {
+      "id": "getty-09-van-gogh-irises",
+      "title": "Irises by Vincent van Gogh (90.PA.20)",
+      "displayDate": "1889",
+      "start": -2545689600000,
+      "summary": "Painted in May 1889 in the walled garden of the Saint-Paul-de-Mausole asylum at Saint-Rémy-de-Provence, Vincent van Gogh's Irises transforms a close-up study of nature into rhythmic, Japanese-inspired color and line. Acquired by the J. Paul Getty Museum in 1990, it is among the most iconic paintings in Los Angeles.",
+      "location": {
+        "lng": 4.8351,
+        "lat": 43.7777,
+        "zoom": 14.5,
+        "pitch": 52,
+        "bearing": -18
+      },
+      "media": {
+        "type": "iiif",
+        "sourceUrl": "https://media.getty.edu/iiif/manifest/53be857e-41e8-4198-b45d-2e0f52d3051b",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum (90.PA.20) · Getty IIIF Presentation 3.0"
+      },
+      "raw": {
+        "__sourceFormat": "iiif",
+        "accessionNumber": "90.PA.20",
+        "linkedArtUri": "https://data.getty.edu/museum/collection/object/c88b3df0-de91-4f5b-a9ef-7b2b9a6d8abb",
+        "localLinkedArtSnapshot": "./data/linked-art/c88b3df0-de91-4f5b-a9ef-7b2b9a6d8abb.json",
+        "homepage": "https://www.getty.edu/art/collection/object/103JNH",
+        "artist": "Vincent van Gogh",
+        "origin": "Saint-Rémy-de-Provence, France",
+        "medium": "Oil on canvas (74.3 × 94.3 cm)",
+        "currentGallery": "Getty Center, Museum West Pavilion, Gallery W204"
+      }
+    },
+    {
+      "id": "getty-10-man-ray-lilies",
+      "title": "[Lillies] by Man Ray (84.XM.1000.1)",
+      "displayDate": "1930",
+      "start": -1262304000000,
+      "summary": "A luminous solarized gelatin silver print made by Man Ray in Paris in 1930, using brief darkroom re-exposure to outline the calla lilies in a glowing silver halo. Acquired in 1984 as part of the transformative purchase of nine major private photography collections that launched the Getty Museum's Department of Photographs.",
+      "location": {
+        "lng": 2.3318,
+        "lat": 48.8422,
+        "zoom": 14,
+        "pitch": 50,
+        "bearing": 5
+      },
+      "media": {
+        "type": "iiif",
+        "sourceUrl": "https://media.getty.edu/iiif/manifest/7f16df33-aeca-4ba9-97c8-1236fe82a269",
+        "rights": "CC0 1.0 J. Paul Getty Museum Open Content",
+        "requiredStatement": "J. Paul Getty Museum (84.XM.1000.1) · Getty IIIF Presentation 3.0"
+      },
+      "raw": {
+        "__sourceFormat": "iiif",
+        "accessionNumber": "84.XM.1000.1",
+        "linkedArtUri": "https://data.getty.edu/museum/collection/object/763eb7c7-8314-4f4d-a4da-3ce24dfc19c1",
+        "localLinkedArtSnapshot": "./data/linked-art/763eb7c7-8314-4f4d-a4da-3ce24dfc19c1.json",
+        "homepage": "https://www.getty.edu/art/collection/object/106HPK",
+        "artist": "Man Ray",
+        "medium": "Solarized gelatin silver print (24.8 × 19.7 cm)",
+        "departmentMilestone": "1984 founding of the Department of Photographs"
+      }
+    },
+    {
+      "id": "getty-11-ranch-house-founding",
+      "title": "Early Collecting (1930s) & Founding of the J. Paul Getty Museum (1954)",
+      "displayDate": "1938 – 1954",
+      "start": -994982400000,
+      "end": -494553600000,
+      "summary": "Beginning in the 1930s—most notably at the 1938 Mortimer L. Schiff auction in London—J. Paul Getty built a major collection of 18th-century French decorative arts, European paintings, and classical antiquities. In 1945 he purchased a 64-acre estate in Pacific Palisades, and in 1954 opened the J. Paul Getty Museum to the public inside his remodeled Ranch House galleries.",
+      "location": {
+        "lng": -118.5649,
+        "lat": 34.0459,
+        "zoom": 15.8,
+        "pitch": 55,
+        "bearing": -20
+      },
+      "footprint": [
+        [
+          -118.5665,
+          34.0449
+        ],
+        [
+          -118.5633,
+          34.0449
+        ],
+        [
+          -118.5633,
+          34.0471
+        ],
+        [
+          -118.5665,
+          34.0471
+        ],
+        [
+          -118.5665,
+          34.0449
+        ]
+      ],
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://www.getty.edu/about/whoweare/history.html",
+        "rights": "CC BY 4.0 Institutional Historical Record · CIDOC-CRM Linked Art",
+        "requiredStatement": "J. Paul Getty Museum Institutional Milestone (1938–1954)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art",
+        "@context": "https://linked.art/ns/v1/linked-art.json",
+        "id": "https://data.getty.edu/museum/collection/activity/ranch-house-founding-1954",
+        "type": "HumanMadeObject",
+        "_label": "J. Paul Getty Museum Founding Galleries (Pacific Palisades Ranch House, 1954)",
+        "identified_by": [
+          {
+            "type": "Name",
+            "content": "J. Paul Getty Museum — Ranch House Galleries (1954)"
+          },
+          {
+            "type": "Identifier",
+            "content": "Institutional Milestone 1938–1954"
+          }
+        ],
+        "classified_as": [
+          {
+            "id": "http://vocab.getty.edu/aat/300312281",
+            "type": "Type",
+            "_label": "Art Museum"
+          },
+          {
+            "id": "http://vocab.getty.edu/aat/300005768",
+            "type": "Type",
+            "_label": "Founding Museum Building"
+          }
+        ],
+        "referred_to_by": [
+          {
+            "type": "LinguisticObject",
+            "content": "J. Paul Getty began collecting seriously in the 1930s (acquiring French decorative arts at the 1938 Schiff sale and the Lansdowne Herakles in 1951), purchased the 64-acre Pacific Palisades estate in 1945, established the J. Paul Getty Museum trust in 1953, and opened the Ranch House galleries to the public in 1954."
+          }
+        ],
+        "produced_by": {
+          "type": "Production",
+          "_label": "Conversion of Pacific Palisades Ranch House into Public Museum Galleries",
+          "timespan": {
+            "type": "TimeSpan",
+            "begin_of_the_begin": "1945-01-01T00:00:00Z",
+            "end_of_the_end": "1954-12-31T23:59:59Z"
+          },
+          "carried_out_by": [
+            {
+              "id": "http://vocab.getty.edu/ulan/500318299",
+              "type": "Person",
+              "_label": "J. Paul Getty (1892–1976)"
+            }
+          ],
+          "took_place_at": [
+            {
+              "type": "Place",
+              "_label": "Getty Ranch House, Pacific Palisades, Los Angeles",
+              "defined_by": "POINT(-118.5649 34.0459)"
+            }
+          ]
+        },
+        "changed_ownership_through": [
+          {
+            "type": "Acquisition",
+            "_label": "Major 1930s Collecting Milestone — Mortimer L. Schiff Sale, Christie's London (1938)",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Founding Collection Acquisition"
+              }
+            ],
+            "timespan": {
+              "type": "TimeSpan",
+              "begin_of_the_begin": "1938-06-22T00:00:00Z",
+              "end_of_the_end": "1938-06-22T23:59:59Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Person",
+                "_label": "Estate of Mortimer L. Schiff"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Person",
+                "_label": "J. Paul Getty"
+              }
+            ]
+          },
+          {
+            "type": "Acquisition",
+            "_label": "Establishment of the J. Paul Getty Museum & Opening of Ranch House Galleries (1954)",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Institutional Founding"
+              }
+            ],
+            "timespan": {
+              "type": "TimeSpan",
+              "begin_of_the_begin": "1953-12-01T00:00:00Z",
+              "end_of_the_end": "1954-05-01T23:59:59Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Person",
+                "_label": "J. Paul Getty"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "J. Paul Getty Museum"
+              }
+            ]
+          }
+        ],
+        "current_owner": [
+          {
+            "type": "Group",
+            "_label": "J. Paul Getty Trust"
+          }
+        ],
+        "current_location": {
+          "type": "Place",
+          "_label": "17985 Pacific Coast Highway, Pacific Palisades, Los Angeles",
+          "defined_by": "POINT(-118.5649 34.0459)"
+        }
+      }
+    },
+    {
+      "id": "getty-12-getty-villa-1974",
+      "title": "Opening of the Getty Villa in Malibu",
+      "displayDate": "1974-01-16",
+      "start": 127526400000,
+      "summary": "As the Ranch House ran out of gallery space, J. Paul Getty commissioned a purpose-built museum down the canyon modeled after the ancient Roman Villa dei Papiri at Herculaneum. Designed by Langdon & Wilson with archaeological advisor Norman Neuerburg, the Getty Villa opened in January 1974 with peristyle gardens, reflecting pools, and classical galleries.",
+      "location": {
+        "lng": -118.5649,
+        "lat": 34.0459,
+        "zoom": 16.2,
+        "pitch": 58,
+        "bearing": -24
+      },
+      "footprint": [
+        [
+          -118.5665,
+          34.0449
+        ],
+        [
+          -118.5633,
+          34.0449
+        ],
+        [
+          -118.5633,
+          34.0471
+        ],
+        [
+          -118.5665,
+          34.0471
+        ],
+        [
+          -118.5665,
+          34.0449
+        ]
+      ],
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://www.getty.edu/visit/villa/",
+        "rights": "CC BY 4.0 Institutional Historical Record · CIDOC-CRM Linked Art",
+        "requiredStatement": "J. Paul Getty Museum Institutional Milestone (January 1974)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art",
+        "@context": "https://linked.art/ns/v1/linked-art.json",
+        "id": "https://data.getty.edu/museum/collection/activity/getty-villa-opening-1974",
+        "type": "HumanMadeObject",
+        "_label": "The Getty Villa (Modeled on the Villa dei Papiri at Herculaneum, 1974)",
+        "identified_by": [
+          {
+            "type": "Name",
+            "content": "The Getty Villa (1974)"
+          },
+          {
+            "type": "Identifier",
+            "content": "Institutional Milestone 1974"
+          }
+        ],
+        "classified_as": [
+          {
+            "id": "http://vocab.getty.edu/aat/300005768",
+            "type": "Type",
+            "_label": "Museum Building"
+          },
+          {
+            "id": "http://vocab.getty.edu/aat/300005517",
+            "type": "Type",
+            "_label": "Roman Villa Reconstruction"
+          }
+        ],
+        "referred_to_by": [
+          {
+            "type": "LinguisticObject",
+            "content": "Constructed between 1970 and 1974 on the Malibu / Pacific Palisades coast after the 1st-century BCE Villa dei Papiri buried by Mount Vesuvius at Herculaneum, housing Getty's antiquities, paintings, and decorative arts until 1997."
+          }
+        ],
+        "produced_by": {
+          "type": "Production",
+          "_label": "Construction of the Getty Villa (Langdon & Wilson with Norman Neuerburg)",
+          "timespan": {
+            "type": "TimeSpan",
+            "begin_of_the_begin": "1970-01-01T00:00:00Z",
+            "end_of_the_end": "1974-01-16T23:59:59Z"
+          },
+          "carried_out_by": [
+            {
+              "type": "Group",
+              "_label": "Langdon & Wilson Architects"
+            },
+            {
+              "type": "Person",
+              "_label": "Norman Neuerburg (Archaeological Consultant)"
+            }
+          ],
+          "took_place_at": [
+            {
+              "type": "Place",
+              "_label": "Getty Villa, Malibu / Pacific Palisades, California",
+              "defined_by": "POINT(-118.5649 34.0459)"
+            }
+          ]
+        },
+        "changed_ownership_through": [
+          {
+            "type": "Acquisition",
+            "_label": "Public Opening of the Getty Villa (January 1974)",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Museum Opening"
+              }
+            ],
+            "timespan": {
+              "type": "TimeSpan",
+              "begin_of_the_begin": "1974-01-16T00:00:00Z",
+              "end_of_the_end": "1974-01-16T23:59:59Z"
+            },
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "J. Paul Getty Museum"
+              }
+            ]
+          },
+          {
+            "type": "Acquisition",
+            "_label": "Bequest of J. Paul Getty's Estate to the J. Paul Getty Trust (1976–1982)",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Endowment Bequest"
+              }
+            ],
+            "timespan": {
+              "type": "TimeSpan",
+              "begin_of_the_begin": "1976-06-06T00:00:00Z",
+              "end_of_the_end": "1982-03-01T23:59:59Z"
+            },
+            "transferred_title_from": [
+              {
+                "type": "Person",
+                "_label": "Estate of J. Paul Getty"
+              }
+            ],
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "J. Paul Getty Trust"
+              }
+            ]
+          }
+        ],
+        "current_owner": [
+          {
+            "type": "Group",
+            "_label": "J. Paul Getty Trust"
+          }
+        ],
+        "current_location": {
+          "type": "Place",
+          "_label": "Getty Villa, Pacific Coast Highway, Los Angeles",
+          "defined_by": "POINT(-118.5649 34.0459)"
+        }
+      }
+    },
+    {
+      "id": "getty-13-getty-center-1997",
+      "title": "Opening of the Getty Center in Brentwood (Richard Meier)",
+      "displayDate": "1997-12-16",
+      "start": 882230400000,
+      "summary": "Opened on 16 December 1997 atop a Santa Monica Mountains ridge in Brentwood, Los Angeles, the Getty Center was designed by Pritzker Prize-winning architect Richard Meier with 1.2 million square feet of cleft Roman travertine and Robert Irwin's Central Garden. It united the Museum's European art, manuscripts, and photography collections with the Getty Research Institute, Conservation Institute, and Foundation.",
+      "location": {
+        "lng": -118.4741,
+        "lat": 34.078,
+        "zoom": 15.8,
+        "pitch": 58,
+        "bearing": -18
+      },
+      "footprint": [
+        [
+          -118.4765,
+          34.0758
+        ],
+        [
+          -118.4718,
+          34.0758
+        ],
+        [
+          -118.4718,
+          34.0802
+        ],
+        [
+          -118.4765,
+          34.0802
+        ],
+        [
+          -118.4765,
+          34.0758
+        ]
+      ],
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://www.getty.edu/visit/center/",
+        "rights": "CC BY 4.0 Institutional Historical Record · CIDOC-CRM Linked Art",
+        "requiredStatement": "J. Paul Getty Trust Institutional Milestone (16 December 1997)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art",
+        "@context": "https://linked.art/ns/v1/linked-art.json",
+        "id": "https://data.getty.edu/museum/collection/activity/getty-center-opening-1997",
+        "type": "HumanMadeObject",
+        "_label": "The Getty Center, Brentwood, Los Angeles (Richard Meier, 1997)",
+        "identified_by": [
+          {
+            "type": "Name",
+            "content": "The Getty Center (Brentwood, Los Angeles)"
+          },
+          {
+            "type": "Identifier",
+            "content": "Institutional Milestone 1997-12-16"
+          }
+        ],
+        "classified_as": [
+          {
+            "id": "http://vocab.getty.edu/aat/300005768",
+            "type": "Type",
+            "_label": "Museum & Research Campus"
+          }
+        ],
+        "referred_to_by": [
+          {
+            "type": "LinguisticObject",
+            "content": "Designed by Richard Meier & Partners with Robert Irwin's Central Garden and OLIN landscape architecture, the hilltop Getty Center opened to the public on 16 December 1997."
+          }
+        ],
+        "produced_by": {
+          "type": "Production",
+          "_label": "Design & Construction of the Getty Center Campus",
+          "timespan": {
+            "type": "TimeSpan",
+            "begin_of_the_begin": "1984-10-01T00:00:00Z",
+            "end_of_the_end": "1997-12-16T23:59:59Z"
+          },
+          "carried_out_by": [
+            {
+              "id": "http://vocab.getty.edu/ulan/500031375",
+              "type": "Person",
+              "_label": "Richard Meier (Architect)"
+            },
+            {
+              "id": "http://vocab.getty.edu/ulan/500022899",
+              "type": "Person",
+              "_label": "Robert Irwin (Central Garden Artist)"
+            }
+          ],
+          "took_place_at": [
+            {
+              "type": "Place",
+              "_label": "1200 Getty Center Drive, Brentwood, Los Angeles",
+              "defined_by": "POINT(-118.4741 34.0780)"
+            }
+          ]
+        },
+        "changed_ownership_through": [
+          {
+            "type": "Acquisition",
+            "_label": "Inauguration of the Getty Center Campus (16 December 1997)",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Campus Inauguration"
+              }
+            ],
+            "timespan": {
+              "type": "TimeSpan",
+              "begin_of_the_begin": "1997-12-16T00:00:00Z",
+              "end_of_the_end": "1997-12-16T23:59:59Z"
+            },
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "J. Paul Getty Trust"
+              }
+            ]
+          }
+        ],
+        "current_owner": [
+          {
+            "type": "Group",
+            "_label": "J. Paul Getty Trust"
+          }
+        ],
+        "current_location": {
+          "type": "Place",
+          "_label": "Getty Center, Brentwood, Los Angeles",
+          "defined_by": "POINT(-118.4741 34.0780)"
+        }
+      }
+    },
+    {
+      "id": "getty-14-getty-villa-reopening-2006",
+      "title": "Renovation & Reopening of the Getty Villa Antiquities Center",
+      "displayDate": "2006-01-28",
+      "start": 1138406400000,
+      "summary": "Following a comprehensive nine-year renovation led by architects Rodolfo Machado and Jorge Silvetti, the Getty Villa reopened on 28 January 2006 as a dedicated museum and educational center for Greek, Roman, and Etruscan antiquities—featuring a new outdoor classical theater, seismic-isolated galleries, and specialized antiquities conservation labs.",
+      "location": {
+        "lng": -118.5649,
+        "lat": 34.0459,
+        "zoom": 16.4,
+        "pitch": 56,
+        "bearing": -15
+      },
+      "footprint": [
+        [
+          -118.5665,
+          34.0449
+        ],
+        [
+          -118.5633,
+          34.0449
+        ],
+        [
+          -118.5633,
+          34.0471
+        ],
+        [
+          -118.5665,
+          34.0471
+        ],
+        [
+          -118.5665,
+          34.0449
+        ]
+      ],
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://www.getty.edu/visit/villa/architecture/",
+        "rights": "CC BY 4.0 Institutional Historical Record · CIDOC-CRM Linked Art",
+        "requiredStatement": "J. Paul Getty Museum Institutional Milestone (28 January 2006)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art",
+        "@context": "https://linked.art/ns/v1/linked-art.json",
+        "id": "https://data.getty.edu/museum/collection/activity/getty-villa-reopening-2006",
+        "type": "HumanMadeObject",
+        "_label": "Renovated Getty Villa Antiquities Museum & Classical Theater (2006)",
+        "identified_by": [
+          {
+            "type": "Name",
+            "content": "Getty Villa — Dedicated Antiquities Center (2006)"
+          },
+          {
+            "type": "Identifier",
+            "content": "Institutional Milestone 2006-01-28"
+          }
+        ],
+        "classified_as": [
+          {
+            "id": "http://vocab.getty.edu/aat/300312281",
+            "type": "Type",
+            "_label": "Antiquities Museum"
+          }
+        ],
+        "referred_to_by": [
+          {
+            "type": "LinguisticObject",
+            "content": "Closed in 1997 when European paintings and decorative arts moved to the Getty Center, the Getty Villa underwent a major renovation by Machado and Silvetti Associates and reopened on 28 January 2006 focused exclusively on ancient Mediterranean art."
+          }
+        ],
+        "produced_by": {
+          "type": "Production",
+          "_label": "Architectural Renovation of the Getty Villa Campus",
+          "timespan": {
+            "type": "TimeSpan",
+            "begin_of_the_begin": "1997-07-06T00:00:00Z",
+            "end_of_the_end": "2006-01-28T23:59:59Z"
+          },
+          "carried_out_by": [
+            {
+              "type": "Group",
+              "_label": "Machado and Silvetti Associates"
+            }
+          ],
+          "took_place_at": [
+            {
+              "type": "Place",
+              "_label": "Getty Villa, Malibu / Pacific Palisades, California",
+              "defined_by": "POINT(-118.5649 34.0459)"
+            }
+          ]
+        },
+        "changed_ownership_through": [
+          {
+            "type": "Acquisition",
+            "_label": "Reopening of the Getty Villa as a Dedicated Antiquities Center (28 January 2006)",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Campus Reopening"
+              }
+            ],
+            "timespan": {
+              "type": "TimeSpan",
+              "begin_of_the_begin": "2006-01-28T00:00:00Z",
+              "end_of_the_end": "2006-01-28T23:59:59Z"
+            },
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "J. Paul Getty Museum Antiquities Department"
+              }
+            ]
+          }
+        ],
+        "current_owner": [
+          {
+            "type": "Group",
+            "_label": "J. Paul Getty Trust"
+          }
+        ],
+        "current_location": {
+          "type": "Place",
+          "_label": "Getty Villa, Pacific Coast Highway, Los Angeles",
+          "defined_by": "POINT(-118.5649 34.0459)"
+        }
+      }
+    },
+    {
+      "id": "getty-15-open-content-linked-art-iiif",
+      "title": "Getty Open Content Program, IIIF & Linked Art Infrastructure",
+      "displayDate": "2013 – 2024",
+      "start": 1376265600000,
+      "end": 1711929600000,
+      "summary": "Launching the Open Content Program in August 2013 with 4,600 free public-domain images, Getty expanded into open museum standards: adopting IIIF Image and Presentation APIs in 2017, launching its CIDOC-CRM Linked Art JSON-LD and SPARQL endpoints at data.getty.edu in 2021–2022, and releasing over 88,000 artworks under CC0 in 2024—the open infrastructure powering every record in this timeline.",
+      "location": {
+        "lng": -118.4741,
+        "lat": 34.078,
+        "zoom": 15.6,
+        "pitch": 54,
+        "bearing": 10
+      },
+      "footprint": [
+        [
+          -118.4765,
+          34.0758
+        ],
+        [
+          -118.4718,
+          34.0758
+        ],
+        [
+          -118.4718,
+          34.0802
+        ],
+        [
+          -118.4765,
+          34.0802
+        ],
+        [
+          -118.4765,
+          34.0758
+        ]
+      ],
+      "media": {
+        "type": "linked-art",
+        "sourceUrl": "https://data.getty.edu/museum/collection/",
+        "rights": "CC0 1.0 Public Domain / CC BY 4.0 Metadata · Getty Open Content",
+        "requiredStatement": "Getty Digital · Open Content, IIIF & Linked Art API (2013–2024)"
+      },
+      "raw": {
+        "__sourceFormat": "linked-art",
+        "@context": "https://linked.art/ns/v1/linked-art.json",
+        "id": "https://data.getty.edu/museum/collection/activity/open-content-linked-art-2013-2024",
+        "type": "HumanMadeObject",
+        "_label": "Getty Open Content Program, IIIF & Linked Art Open Data Infrastructure (2013–2024)",
+        "identified_by": [
+          {
+            "type": "Name",
+            "content": "Getty Open Content, IIIF & Linked Art Platform"
+          },
+          {
+            "type": "Identifier",
+            "content": "https://data.getty.edu/museum/collection/"
+          }
+        ],
+        "classified_as": [
+          {
+            "id": "http://vocab.getty.edu/aat/300404670",
+            "type": "Type",
+            "_label": "Open Linked Data Infrastructure"
+          }
+        ],
+        "referred_to_by": [
+          {
+            "type": "LinguisticObject",
+            "content": "August 2013: Open Content Program launches with 4,600 public-domain images. June 2017: IIIF Image & Presentation APIs launch across 30,000+ images. 2021–2022: Getty Museum Collection Linked Art JSON-LD API, ActivityStreams, and SPARQL endpoint launch at data.getty.edu. 2024: Over 88,000 high-resolution images released under CC0."
+          }
+        ],
+        "produced_by": {
+          "type": "Production",
+          "_label": "Development of Getty Open Content, IIIF & Linked Art APIs",
+          "timespan": {
+            "type": "TimeSpan",
+            "begin_of_the_begin": "2013-08-12T00:00:00Z",
+            "end_of_the_end": "2024-04-01T23:59:59Z"
+          },
+          "carried_out_by": [
+            {
+              "type": "Group",
+              "_label": "Getty Digital & J. Paul Getty Trust"
+            },
+            {
+              "type": "Group",
+              "_label": "Linked Art Editorial Board & IIIF Consortium"
+            }
+          ],
+          "took_place_at": [
+            {
+              "type": "Place",
+              "_label": "Getty Center, Los Angeles",
+              "defined_by": "POINT(-118.4741 34.0780)"
+            }
+          ]
+        },
+        "changed_ownership_through": [
+          {
+            "type": "Acquisition",
+            "_label": "Launch of the Getty Open Content Program (August 2013)",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Open Access Launch"
+              }
+            ],
+            "timespan": {
+              "type": "TimeSpan",
+              "begin_of_the_begin": "2013-08-12T00:00:00Z",
+              "end_of_the_end": "2013-08-12T23:59:59Z"
+            },
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "Global Public & Research Community"
+              }
+            ]
+          },
+          {
+            "type": "Acquisition",
+            "_label": "Rollout of Getty IIIF Presentation & Linked Art JSON-LD APIs (2017–2022)",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "Open Standards Infrastructure"
+              }
+            ],
+            "timespan": {
+              "type": "TimeSpan",
+              "begin_of_the_begin": "2017-06-01T00:00:00Z",
+              "end_of_the_end": "2022-06-01T23:59:59Z"
+            },
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "IIIF & Linked Art Ecosystem"
+              }
+            ]
+          },
+          {
+            "type": "Acquisition",
+            "_label": "Expansion to 88,000+ CC0 Public Domain Collection Images (2024)",
+            "classified_as": [
+              {
+                "type": "Type",
+                "_label": "CC0 Open Release"
+              }
+            ],
+            "timespan": {
+              "type": "TimeSpan",
+              "begin_of_the_begin": "2024-03-01T00:00:00Z",
+              "end_of_the_end": "2024-04-01T23:59:59Z"
+            },
+            "transferred_title_to": [
+              {
+                "type": "Group",
+                "_label": "Public Domain (CC0 1.0)"
+              }
+            ]
+          }
+        ],
+        "current_owner": [
+          {
+            "type": "Group",
+            "_label": "J. Paul Getty Trust"
+          }
+        ],
+        "current_location": {
+          "type": "Place",
+          "_label": "Getty Center, Los Angeles",
+          "defined_by": "POINT(-118.4741 34.0780)"
+        }
+      }
+    }
+  ]
+}
